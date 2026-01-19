@@ -8,11 +8,16 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      colors: {
+        'theme-white': '#000000',
+        'theme-black': '#ffffff',
+        'theme-silver': '#C0C0C0',
       },
+      fontFamily: {
+      marker: ['var(--font-marker)', 'cursive'], // Muhammad Ali heading ke liye
+      handwriting: ['var(--font-handwriting)', 'sans-serif'], // About Me labels ke liye
+        sans: ['ui-sans-serif', 'system-ui', 'sans-serif'],
+      }
     },
   },
   plugins: [],
